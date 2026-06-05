@@ -9,6 +9,9 @@ def home():
     return {"message": "Hello World"}
 @app.get("/about")
 def about():
+    return {"project": "Learning FastAPI"}
+@app.get("/about")
+def about():
     return {"info": "This is about page"}
 @app.get("/user/{name}")
 def get_user(name: str):
